@@ -1,0 +1,29 @@
+.actions {
+  display: flex;
+  gap: 8px;
+}
+
+button.clear-completed {
+  margin-top: 16px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  background-color: #ff5959;
+  color: white;
+}
+
+button.clear-completed:hover {
+  background-color: #ff2e2e;
+}
+
+button.delete {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  color: #ff5959;
+}
+
+button.delete:hover {
+  color: #ff2e2e;
+}
